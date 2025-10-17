@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+  width: 60%;
+  margin: 40px auto;
+}
+.post {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
