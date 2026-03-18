@@ -10,7 +10,9 @@ WORKDIR /usr/src/app
 COPY package*.json ./
 
 # Install production dependencies.
-RUN npm install --only=production
+# Using npm ci is faster and more reliable than npm install.
+# Added --loglevel verbose to show what npm is doing during installation.
+RUN npm ci --only=production --loglevel verbose
 
 # Copy local code to the container image.
 COPY . .
