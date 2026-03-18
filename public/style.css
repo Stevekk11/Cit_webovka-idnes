@@ -1,10 +1,22 @@
 body {
-  font-family: sans-serif;
-  width: 60%;
-  margin: 40px auto;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f9fa 0%, #eef3f8 100%);
 }
+
 .post {
-  border-bottom: 1px solid #ccc;
-  margin-bottom: 20px;
-  padding-bottom: 10px;
+  border-radius: 1rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.post:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.75rem 1.5rem rgba(33, 37, 41, 0.1) !important;
+}
+
+.post .card-title {
+  line-height: 1.35;
+}
+
+.post .card-text {
+  color: #2f3b46;
 }
